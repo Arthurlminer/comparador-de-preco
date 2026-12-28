@@ -37,7 +37,7 @@
     </section>
 
     <section id="view-detail" class="view">
-      <div class="page-title-row"><div><button class="back-btn" data-view="produtos">‹ Produtos</button><h1>Detalhes do produto</h1></div><button class="icon-btn light" id="editProductBtn" title="Editar produto">✎</button></div>
+      <div class="page-title-row"><div><button class="back-btn" data-view="produtos">‹ Produtos</button><h1>Detalhes do produto</h1></div><div class="detail-actions"><button class="icon-btn light" id="editProductBtn" title="Editar produto">✎</button><button class="icon-btn danger-icon" id="deleteProductBtn" title="Excluir produto">⌫</button></div></div>
       <div id="productDetail"></div>
     </section>
 
@@ -52,7 +52,7 @@
       <div class="settings-card"><h2>Backup e exportação</h2><p>Exporte cidades, produtos, preços e fotografias em um arquivo JSON.</p><div class="button-row"><button class="primary-btn" id="exportBackupBtn">Exportar backup</button><button class="secondary-btn" id="importBackupBtn">Importar backup</button><input id="importFile" type="file" accept="application/json,.json" hidden></div><p class="small muted">A importação substitui os dados atuais. Faça um backup antes de restaurar.</p></div>
       <div class="settings-card"><h2>Exportar preços</h2><p>Gere uma planilha CSV que pode ser aberta no Excel.</p><button class="secondary-btn" id="exportCsvBtn">Exportar CSV</button></div>
       <div class="settings-card"><h2>Armazenamento</h2><p id="storageInfo" class="muted">Verificando...</p><button class="danger-btn" id="clearDataBtn">Apagar todos os dados</button></div>
-      <p class="version">Comparador de Preços · versão 1.0</p>
+      <p class="version">Comparador de Preços · versão 1.1</p>
     </section>
   </main>
 
