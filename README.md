@@ -1,12 +1,20 @@
-# Comparador de Preços — versão 2.0
+# Comparador de Preços — versão visual 2.1
 
-PWA para organizar cidades, produtos, lojas e preços, com fotos, comparação por moeda, exportação JSON/CSV e links de localização.
+PWA para organizar cidades, produtos, lojas e preços, com comparação por moeda e backup local.
 
-## Instalação
-Publique todos os arquivos desta pasta no mesmo diretório do GitHub Pages. No iPhone, abra no Safari e use Compartilhar → Adicionar à Tela de Início.
+## Novidades visuais
+- Identidade azul-marinho, creme e terracota com maior contraste.
+- Cartões de cidades com fotografias de Tóquio, Osaka, Nagoya e Chicago como imagens iniciais; fotos próprias podem ser enviadas no cadastro/edição.
+- Navegação inferior com Início, Produtos, Lojas, Mapa e Mais.
+- Cartões de produtos, detalhes e comparação com destaques verdes para os menores preços.
 
 ## Dados e compatibilidade
-A aplicação mantém o banco IndexedDB existente: `comparador-precos-db`, versão 1, store `appdata`, registro `root`. Isso permite carregar os dados locais da versão anterior no mesmo domínio e aparelho. Faça um backup JSON antes de atualizar, como precaução. O armazenamento é local e não sincroniza automaticamente entre aparelhos.
+- Mantém o IndexedDB `comparador-precos-db`, versão 1, store `appdata` e chave `root`, compatíveis com os dados da versão anterior.
+- Os dados permanecem locais no aparelho/navegador; exporte um backup antes de atualizar.
+- Atualiza o cache do Service Worker para carregar os novos arquivos.
 
-## Testes
-JavaScript validado sintaticamente com Node.js. O funcionamento do IndexedDB e a interface precisam ser conferidos no Safari/iPhone após a instalação; não foi possível executar teste físico no aparelho.
+## Publicação
+Substitua os arquivos do repositório pelos arquivos deste pacote, mantendo o mesmo endereço HTTPS. Depois de publicar, feche e reabra o PWA. Se o iPhone ainda mostrar a versão antiga, abra o endereço no Safari uma vez e atualize a página.
+
+## Limitações
+A tela de mapa desta versão é uma representação visual e links para abrir locais no mapa externo; não é navegação cartográfica ao vivo. Não há busca automática de preços nem conversão cambial automática.

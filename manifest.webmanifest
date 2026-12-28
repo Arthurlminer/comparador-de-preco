@@ -4,8 +4,8 @@
   "description": "Compare preços por cidade, loja e moeda.",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#f7f0e7",
-  "theme_color": "#102b46",
+  "background_color": "#fff4e8",
+  "theme_color": "#082b4b",
   "icons": [
     {
       "src": "icon.svg",
